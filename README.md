@@ -54,6 +54,7 @@ Open daarna:
 
 ## Bestanden
 
+- `stromer-actie.php` opent de persoonlijke opvolgmail voor ST2- en ST3-aanvragen na aanmelden. Voor offline gebruik kun je `src/stromer-actie.html` rechtstreeks openen in een browser. Vul naam, e-mailadres, model en particulier of leasing in. Controleer het concept en open het in je mailprogramma. Je kunt ook de tekst kopiëren of het Outlook-concept (.eml) downloaden.
 - `index.php`: formulier en preview
 - `send.php`: validatie en Outlook-deeplink
 - `src/config.php`: Bookings-link
