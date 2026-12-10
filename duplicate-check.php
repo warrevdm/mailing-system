@@ -45,7 +45,7 @@ foreach ($rows as $row) {
         'note' => (string) $row['pickup_note'],
         'sender' => (string) $row['sender_name'],
         'created_at' => (string) $row['created_at'],
-        'type' => str_contains(mb_strtolower($subject), 'bestelling') ? 'Collect & Go' : 'Nieuwe fiets',
+        'type' => str_starts_with((string) $row['bike_type'], 'Stromer leadopvolging: ') ? 'Stromer leadopvolging' : (str_contains(mb_strtolower($subject), 'bestelling') ? 'Collect & Go' : 'Nieuwe fiets'),
         'exact_item' => $isExact,
     ];
 }
